@@ -1,0 +1,1 @@
+![](https://github.com/spisakt/pTFCE/blob/master/img/pTFCE_for_dummies.png)
