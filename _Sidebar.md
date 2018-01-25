@@ -1,1 +1,1 @@
-![](https://github.com/spisakt/pTFCE/blob/master/img/pTFCE_for_dummies.png)
+![](https://github.com/spisakt/pTFCE/blob/master/img/sidebar_real_data.png)
