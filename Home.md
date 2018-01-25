@@ -6,4 +6,6 @@ The core of pTFCE is a conditional probability, calculated based on Bayes' rule,
 The results suggest that pTFCE is more robust to various ground truth shapes and provides a stricter control over cluster "leaking" than TFCE and, in the most realistic cases, further improves its sensitivity.
 Correction for multiple comparison can be trivially performed on the enhanced P-values, without the need for permutation testing, thus pTFCE is well-suitable for the improvement of statistical inference in any neuroimaging workflow.
 
+
+
 ![](https://github.com/spisakt/pTFCE/blob/master/img/pTFCE_for_dummies.png)
