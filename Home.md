@@ -1,6 +1,6 @@
 # pTFCE: probabilistic Treshold-free Cluster Enhancement 
 
-The threshold-free cluster enhancement (TFCE) approach integrates cluster information into voxel-wise statistical inference to enhance detectability of neuroimaging signal. Despite the significantly increased sensitivity, the application of TFCE is limited by several factors: (i) generalization to data structures, like brain network connectivity data is not trivial, (ii) TFCE values are in an arbitrary unit, therefore, P-values can only be obtained by a computationally demanding permutation-test.
+The threshold-free cluster enhancement (TFCE) [1] approach integrates cluster information into voxel-wise statistical inference to enhance detectability of neuroimaging signal. Despite the significantly increased sensitivity, the application of TFCE is limited by several factors: (i) generalization to data structures, like brain network connectivity data is not trivial, (ii) TFCE values are in an arbitrary unit, therefore, P-values can only be obtained by a computationally demanding permutation-test.
 
 Here, we introduce a probabilistic approach for TFCE (pTFCE), that gives a simple general framework for topology-based belief boosting.
 
@@ -9,6 +9,9 @@ The core of pTFCE is a conditional probability, calculated based on Bayes' rule,
 The results suggest that pTFCE is more robust to various ground truth shapes and provides a stricter control over cluster "leaking" than TFCE and, in the most realistic cases, further improves its sensitivity.
 Correction for multiple comparison can be trivially performed on the enhanced P-values, without the need for permutation testing, thus pTFCE is well-suitable for the improvement of statistical inference in any neuroimaging workflow.
 
+## Graphical abstract
+![](https://github.com/spisakt/pTFCE/blob/master/img/graphical_abstract.png)
 
-
+## Relation to TFCE
 ![](https://github.com/spisakt/pTFCE/blob/master/img/pTFCE_for_dummies.png)
+
