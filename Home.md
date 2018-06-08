@@ -21,5 +21,5 @@ The following pages provide and overview of the theoretical basis (for a full de
  5.2 Usage
 6. Nipype interface
 
-
+## Graphical abstract
 ![](https://github.com/spisakt/pTFCE/blob/master/img/graphical_abstract.png)
