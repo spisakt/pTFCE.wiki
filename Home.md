@@ -5,7 +5,10 @@ Welcome to the wiki pages of pTFCE!
 pTFCE (probabilistic TFCE) is an effective method to enhance detectability of neuroimaging signal.
 It performs topology-based belief boosting by integrating cluster information into voxel-wise statistical inference.
 
-The following pages provide and overview of the theoretical basis (for a full description, please refer to the pTFCE paper[1]), and a some examples for the usage of the pTFCE technique.
+The following pages provide and overview of the theoretical basis, and a some examples for the usage of the pTFCE technique.
+
+For a detailed description and theory, please refer to:
+
 
 ## Contents
 1. Overview
