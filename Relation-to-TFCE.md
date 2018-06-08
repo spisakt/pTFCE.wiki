@@ -1,0 +1,4 @@
+## Relation to TFCE
+Both TFCE and pTFCE are based on the integration of cluster-forming height threshold (h1, h2, …, hn) and the supporting section or cluster size (c<sub>1</sub>, c2, …, cn) at that given height. The difference is that, while TFCE combines raw measures of height and cluster size to an arbitrary unit, pTFCE realises the integration by constructing the conditional probability p(h|c) based on Bayes’ rule, thereby providing a natural adjustment for various signal topologies. Aggregating this probability across height thresholds provides enhanced P-values directly, without the need of permutation testing.
+Since a p(h_i|c_i) value correspond to the actual threshold hi and not the actual voxel value v_x, a special **equidistant incremental logarithmic probability aggregation** method is needed to construct the enhanced probability.
+![](https://github.com/spisakt/pTFCE/blob/master/img/pTFCE_for_dummies.png)
