@@ -21,3 +21,5 @@ The following pages provide and overview of the theoretical basis (for a full de
  5.2 Usage
 6. Nipype interface
 
+
+![](https://github.com/spisakt/pTFCE/blob/master/img/graphical_abstract.png)
