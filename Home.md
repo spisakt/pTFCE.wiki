@@ -26,5 +26,6 @@ For a detailed description and theory, please refer to:
  5.2 Usage
 6. Nipype interface
 
-## Graphical abstract
+***
+
 ![](https://github.com/spisakt/pTFCE/blob/master/img/graphical_abstract.png)
