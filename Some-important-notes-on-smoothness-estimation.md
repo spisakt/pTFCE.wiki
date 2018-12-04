@@ -29,7 +29,7 @@ Output is to be handled as above.
      - search volume: `SPM.xVol.S`
      - number of resels: `SPM.xVol.R(4)`
 
-Note that the pTFCE SPM Toolbox uses the values from the SPM.mat.
+Note that the [pTFCE SPM Toolbox](https://github.com/spisakt/pTFCE/wiki/4.-SPM-Toolbox) uses the values from the SPM.mat.
 
 
 ***
