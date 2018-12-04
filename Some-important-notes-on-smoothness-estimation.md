@@ -1,6 +1,6 @@
 # Using the 4D residual for smoothness estimation
 
-The R-package (from version 0.1.1) is able to compute the smoothness parameters of the underlying Gaussian Random Field model based on the 4D residual file, which is more accurate than Z-stat image based smoothness.
+The [R-package](https://github.com/spisakt/pTFCE/wiki/3.-R-package) (from version 0.1.1) is able to compute the smoothness parameters of the underlying Gaussian Random Field model based on the 4D residual file, which is more accurate than Z-stat image based smoothness.
 Using the 4D residual for smoothness estimation is the **recommended** way to assess image smoothness.
 
 The 4D residual file can be obtained:
