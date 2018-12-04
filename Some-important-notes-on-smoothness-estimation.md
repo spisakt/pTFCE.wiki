@@ -16,7 +16,7 @@ These smoothness parameters can be obtained as follows:
 * FSL FEAT: use the smoothness information written out by feat into the text file `<feat_analysis_folder>/<cope.X.feat>/stats/smoothness`.
 
 Please note that the RESELS field of the output is not the number of resets, but the reset size (in voxels).
-Therefore, parameters have too specified as follows:
+Therefore, parameters have to be specified as follows:
 
  ` V = <VOLUME>`
 
