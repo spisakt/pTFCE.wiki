@@ -18,9 +18,9 @@ These smoothness parameters can be obtained as follows:
 Please note that the RESELS field of the output is not the number of resets, but the reset size (in voxels).
 Therefore, parameters have too specified as follows:
 
- ` V = "VOLUME"`
+ ` V = <VOLUME>`
 
-  `Rd = "VOLUME"/"RESELS>"`
+  `Rd = <VOLUME>/<RESELS>`
 
 * FSL smoothest: smoothness parameters can be calculated by the "smoothest" command line tool of FSL, as well.
 Output is to be handled as above.
