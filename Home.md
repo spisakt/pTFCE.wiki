@@ -35,6 +35,8 @@ For a detailed description and theory, please refer to (and please cite):
 
 6. [The Nipype interface](https://github.com/spisakt/pTFCE/wiki/6.-Nipype-Interface)
 
+7. [Notes on smoothness estimation](https://github.com/spisakt/pTFCE/wiki/Some-important-notes-on-smoothness-estimation)
+
 [Citation and References](https://github.com/spisakt/pTFCE/wiki/Citation-&-References)
 
 ***
