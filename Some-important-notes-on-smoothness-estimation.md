@@ -9,7 +9,7 @@ The 4D residual file can be obtained:
 * AFNI 3dLME: Use the `-resid PREFIX` to output the 4d residual file.
 * SPM: See this [link](http://akiraoconnor.org/2010/03/24/keeping-residuals-after-spm-estimation/). (But consider using the [pTFCE SPM Toolbox](https://github.com/spisakt/pTFCE/wiki/4.-SPM-Toolbox), see below)
 
-Alternatively, you can rely on smoothness parameters estimated by 3rd party software tools and pass the number of voxels to the _V_, and the number of resels (or revel count) to the _Rd_ parameter of the ptfce function.
+Alternatively, you can rely on smoothness parameters estimated by 3rd party software tools and pass the number of voxels to the _V_, and the number of resels (or resel count) to the _Rd_ parameter of the ptfce function.
 
 These smoothness parameters can be obtained as follows:
 
