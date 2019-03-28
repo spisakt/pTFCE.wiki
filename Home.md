@@ -1,6 +1,6 @@
 # pTFCE: probabilistic Treshold-free Cluster Enhancement 
 
-Welcome to the wiki pages of pTFCE!
+Welcome to the [wiki pages](https://spisakt.github.io/pTFCE/) of pTFCE!
 
 pTFCE (probabilistic TFCE) is a cluster-enhancement method to improve detectability of neuroimaging signal.
 It performs topology-based belief boosting by integrating cluster information into voxel-wise statistical inference.
